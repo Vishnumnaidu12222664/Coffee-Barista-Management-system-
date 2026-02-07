@@ -1,0 +1,19 @@
+# Backend
+barista/target/
+barista/src/main/resources/application.properties
+
+# Frontend
+baristafrontend/node_modules/
+baristafrontend/.env
+
+# Env
+.env
+*.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
